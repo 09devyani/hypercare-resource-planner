@@ -3,7 +3,7 @@
 A shift planning dashboard for go-live **hypercare** support, with automatic shift rotation
 and shift times in both US and India time zones.
 
-> **Note:** Built at Bristlecone for client GROWMARK's S/4HANA hypercare. The code and
+> **Note:** Built at Bristlecone for client US Agribussiness S/4HANA hypercare. The code and
 > resource data belong to the company and the client, so this repository describes the
 > project only.
 
